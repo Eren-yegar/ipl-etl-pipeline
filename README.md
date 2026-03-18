@@ -38,4 +38,4 @@ ETL_pipeline/
    python main.py
 
 ## Data Source
-IPL Matches Dataset from Kaggle (2008-2022)
+IPL Matches Dataset from Kaggle (2008-2021)
